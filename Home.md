@@ -1,1 +1,10 @@
-Welcome to the cutego wiki!
+
+-	\[[Installation|Installation]]
+-	\[[Available Tools|Available Tools]]
+-	\[[Getting Started|Getting Started]]
+-	\[[Bundling Assets|Bundling Assets]]
+-	\[[Setting the Application Icon|Setting the Application Icon]]
+-	\[[Deploying Applications|Deploying Application]]
+-	\[[Frequently Asked Questions (FAQ)|FAQ]]
+-	\[[Common Issues|Common Issues]]
+-	\[[Gallery|Gallery]]
